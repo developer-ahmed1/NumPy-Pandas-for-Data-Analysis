@@ -1,0 +1,11 @@
+# Exclude report generator and generated reports
+generate_report.py
+Task_04_Data_Analysis_Report.docx
+PKCERT_Task_04_NumPy_Pandas_Data_Analysis.docx
+
+# Exclude python cache
+__pycache__/
+*.pyc
+
+# Exclude temporary script files
+dump_docx.py
